@@ -1,0 +1,1 @@
+<div class="sidebar">Menu latérale gauche</div>

@@ -1,0 +1,6 @@
+.sidebar {
+    grid-area: sidebar;
+    background-color: #34495e;
+    color: white;
+    padding: 20px;
+}
